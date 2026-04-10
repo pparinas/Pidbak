@@ -1,0 +1,19 @@
+# Personal notes — not tracked in version control
+github-cheatsheet.md
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Publish output
+publish/
